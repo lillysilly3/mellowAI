@@ -23,9 +23,13 @@ MellowAI sends your prompt to Gemini, which responds with a plan and a series of
 | `write_file`      | Write or overwrite a file                     |
 | `run_python_file` | Execute a Python file with optional arguments |
 
-## Getting Started
+## Prerequisites
 
-Requires Python 3.13+, [uv](https://docs.astral.sh/uv/), and a [Gemini API key](https://aistudio.google.com/apikey).
+- Python 3.13+
+- [uv](https://docs.astral.sh/uv/) package manager
+- [Gemini API key](https://aistudio.google.com/apikey)
+
+## Getting Started
 
 ```bash
 git clone https://github.com/lillysilly3/mellowAI.git
@@ -59,7 +63,7 @@ mellowAI/
 └── uv.lock
 ```
 
-## What I Learned
+## What I Explored
 
 - **Gemini API** — Using Google's `google-genai` SDK to send prompts and handle responses
 - **Function calling** — Defining tool schemas and letting the model decide when and how to call them
